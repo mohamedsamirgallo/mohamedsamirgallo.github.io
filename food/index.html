@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كشري هند - اطلب أونلاين</title>
+<meta name="theme-color" content="#0e5a3c">
+<meta name="description" content="كشري هند - اطلب الكشري والمكرونة والحلويات أونلاين، والتوصيل لحد باب البيت.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 11h18a9 9 0 0 1-18 0Z" fill="#d4a545"/><path d="M2 11h20" stroke="#0e5a3c" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="7.5" r="1.1" fill="#f3e3bd"/><circle cx="12" cy="6.6" r="1.1" fill="#f3e3bd"/><circle cx="16" cy="7.5" r="1.1" fill="#f3e3bd"/></svg>
+      </div>
+      <div class="brand-text">
+        <h1 id="shopName">كشري هند</h1>
+        <p id="shopTagline">كشري على أصوله</p>
+      </div>
+    </div>
+    <a class="call" id="callBtn" href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C11.6 21 3 12.4 3 2.9a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1l-2.2 2.3Z" fill="currentColor"/></svg>
+      <span id="callText" dir="ltr">اتصل</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <img id="heroImg" src="img/hero.jpg" alt="طبق كشري">
+    <div class="hero-overlay">
+      <h2 id="heroTitle">كشري على أصوله</h2>
+      <p id="heroSub">مطبوخ طازة كل يوم</p>
+    </div>
+  </section>
+
+  <nav class="cats" id="cats" aria-label="أقسام المنيو"></nav>
+
+  <div id="menu" class="menu"></div>
+
+  <section class="info">
+    <div class="info-row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>مواعيد العمل</strong><p id="infoHours"></p></div></div>
+    <div class="info-row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><strong>العنوان</strong><p id="infoAddress"></p></div></div>
+    <div class="info-row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M8.5 17h6l-2-8h-3"/><path d="M14.5 9h3l1 8"/><path d="M9 9h4"/></svg></span><div><strong>التوصيل</strong><p id="infoDelivery"></p></div></div>
+  </section>
+
+  <footer class="foot">
+    <p id="footName">كشري هند</p>
+    <p class="foot-note">الموقع ده نسخة تجريبية للعرض</p>
+  </footer>
+</main>
+
+<div class="cartbar" id="cartbar" hidden>
+  <button class="cartbar-btn" id="openCart" type="button">
+    <span class="cartbar-count"><span id="barCount">0</span> صنف</span>
+    <span class="cartbar-total" id="barTotal">0 ج.م</span>
+    <span class="cartbar-go">اعرض السلة</span>
+  </button>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head">
+      <h2 id="sheetTitle">السلة</h2>
+      <button class="icon-btn" type="button" data-close aria-label="إغلاق">✕</button>
+    </div>
+    <div class="sheet-body">
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="field">
+        <label class="field-label">نوع الطلب</label>
+        <div class="segmented" id="typeSeg">
+          <button type="button" data-type="takeaway" class="seg active">سفري</button>
+          <button type="button" data-type="delivery" class="seg">توصيل</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="custName">الاسم</label>
+        <input id="custName" type="text" placeholder="اسمك" autocomplete="name">
+      </div>
+
+      <div class="field" id="addrField" hidden>
+        <label class="field-label" for="custAddr">العنوان</label>
+        <textarea id="custAddr" rows="2" placeholder="الشارع، رقم العمارة، علامة مميزة"></textarea>
+        <p class="hint" id="addrHint"></p>
+      </div>
+
+      <div class="totals">
+        <div class="row"><span>المجموع</span><span id="sumSubtotal">0 ج.م</span></div>
+        <div class="row" id="sumDeliveryRow" hidden><span>التوصيل</span><span id="sumDelivery">0 ج.م</span></div>
+        <div class="row total"><span>الإجمالي</span><span id="sumTotal">0 ج.م</span></div>
+      </div>
+
+      <p class="error" id="cartError" hidden></p>
+
+      <a class="wa-btn" id="waBtn" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-.9 0-1.6-.3a11 11 0 0 1-5.6-4.9c-.5-.9-.8-1.7-.8-2.4 0-.6.4-1.3.8-1.6.2-.2.4-.3.6-.3h.5c.2 0 .3 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.1-.2.3-.1.5.4.7 1 1.4 1.6 1.9.6.4 1.1.6 1.4.7.2.1.4 0 .5-.1l.6-.7c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.3 0 .1 0 .6-.3 1Z" fill="currentColor"/></svg>
+        اطلب على واتساب
+      </a>
+      <button class="clear-btn" id="clearCart" type="button">تفريغ السلة</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
