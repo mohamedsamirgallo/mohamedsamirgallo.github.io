@@ -351,7 +351,7 @@
     .band{padding:80px 0}
     .contact{padding:84px 0}
     .cards{grid-template-columns:repeat(4,1fr);gap:16px}
-    .works{grid-template-columns:repeat(3,1fr);gap:20px}
+    .works{grid-template-columns:repeat(2,1fr);gap:20px}
     .steps{grid-template-columns:repeat(3,1fr);gap:26px}
     .step{padding-inline-start:0;padding-bottom:0;padding-top:60px}
     .step::before{top:0}
@@ -370,6 +370,14 @@
     *{transition-duration:.001ms !important;animation-duration:.001ms !important}
     .js .reveal{opacity:1;transform:none}
   }
+
+  .works-groups{display:flex;flex-direction:column;gap:38px;margin-top:34px}
+  .wgroup-title{
+    font-size:.92rem;font-weight:700;color:var(--muted);
+    display:flex;align-items:center;gap:12px;margin:0 0 16px;
+  }
+  .wgroup-title::after{content:"";flex:1;height:1px;background:var(--line)}
+  .wgroup .works{margin-top:0}
 </style>
 </head>
 <body>
@@ -461,57 +469,85 @@
       <div class="sec-head reveal">
         <span class="kicker">الأعمال</span>
         <h2>شغل شغّال على النت دلوقتي</h2>
-        <p class="sec-sub">دول تلات حاجات شغالة فعلاً — افتح أي واحد فيهم من موبايلك وجرّبه بنفسك.</p>
+        <p class="sec-sub">مشاريع شغالة فعلاً — دي صور من شاشاتها الحقيقية زي ما هي على النت.</p>
       </div>
 
-      <div class="works">
+      <div class="works-groups">
+      <div class="wgroup reveal">
+        <h3 class="wgroup-title">أبلكيشنات إدارة</h3>
+        <div class="works">
         <article class="work reveal">
           <div class="shot">
             <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>mohamedsamirgallo.github.io/maroor</span></div>
-            <img src="assets/maroor.webp" width="1200" height="750" loading="lazy" alt="شاشة أبلكيشن مكتب المرور لتسجيل خدمات العملاء">
+            <img src="assets/works/maroor.webp" width="1200" height="750" loading="lazy" decoding="async" alt="شاشة أبلكيشن مكتب المرور لتسجيل خدمات العملاء">
           </div>
           <div class="work-body">
-            <span class="tag">أبلكيشن إدارة</span>
-            <h3>مكتب مرور</h3>
-            <p>تسجيل عميل جديد، اختيار الخدمة (نقل ملكية، تجديد استمارة)، والبحث في العملاء المؤكدين وإضافة شغل لعميل موجود.</p>
-            <a class="open" href="https://mohamedsamirgallo.github.io/maroor/">
-              افتح الأبلكيشن
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+            <h3>مكتب المرور</h3>
+            <p>تسجيل عملاء وخدمات، بحث في العملاء المؤكدين، ولوحة إدارة لمتابعة الشغل.</p>
           </div>
         </article>
-
+        </div>
+      </div>
+      <div class="wgroup reveal">
+        <h3 class="wgroup-title">متاجر وطلبات</h3>
+        <div class="works">
         <article class="work reveal">
           <div class="shot">
             <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>mohamedsamirgallo.github.io/kfg</span></div>
-            <img src="assets/kfg.webp" width="1200" height="750" loading="lazy" alt="شاشة متجر قدري افضلي جروب لعرض العدد والأدوات">
+            <img src="assets/works/kfg.webp" width="1200" height="750" loading="lazy" decoding="async" alt="شاشة متجر قدري الفضالي جروب لعرض المنتجات">
           </div>
           <div class="work-body">
-            <span class="tag">متجر وأوردرات</span>
-            <h3>قدري افضلي جروب</h3>
-            <p>متجر عدد وأدوات: المنتجات بصورها وأسعارها، بحث، سلة، وأوردر بيوصل للمحل من غير مكالمات.</p>
-            <a class="open" href="https://mohamedsamirgallo.github.io/kfg/">
-              افتح المتجر
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+            <h3>قدري الفضالي جروب</h3>
+            <p>متجر عدد وأدوات: المنتجات بصورها وأسعارها، بحث، سلة، وأوردر بيوصل للمحل.</p>
           </div>
         </article>
-
+        </div>
+      </div>
+      <div class="wgroup reveal">
+        <h3 class="wgroup-title">مواقع وتطبيقات</h3>
+        <div class="works">
         <article class="work reveal">
           <div class="shot">
             <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>mohamedsamirgallo.github.io/aqar</span></div>
-            <img src="assets/aqar.webp" width="1200" height="750" loading="lazy" alt="شاشة موقع عقارات سيدي سالم بعرض العقارات المتاحة">
+            <img src="assets/works/aqar.webp" width="1200" height="750" loading="lazy" decoding="async" alt="شاشة موقع عقارات سيدي سالم بعرض العقارات المتاحة">
           </div>
           <div class="work-body">
-            <span class="tag">صفحة تعريفية</span>
             <h3>عقارات سيدي سالم</h3>
-            <p>عروض العقارات بالصور والمساحة وسعر المتر، وفلترة، وزرار واتساب للتواصل على طول.</p>
-            <a class="open" href="https://mohamedsamirgallo.github.io/aqar/">
-              افتح الموقع
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+            <p>شقق وأراضي ومحلات بالصور والمساحات والأسعار، مع فلترة وتواصل واتساب.</p>
           </div>
         </article>
+        <article class="work reveal">
+          <div class="shot">
+            <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>mohamedsamirgallo.github.io/mzakra</span></div>
+            <img src="assets/works/mzakra.webp" width="1200" height="750" loading="lazy" decoding="async" alt="شاشة الصفحة الرئيسية لتطبيق ذاكرلي">
+          </div>
+          <div class="work-body">
+            <h3>ذاكرلي</h3>
+            <p>تطبيق مذاكرة لطلاب علوم طنطا: كروت وأسئلة وتحدّي يومي، ويشتغل من غير إنترنت.</p>
+          </div>
+        </article>
+        <article class="work reveal">
+          <div class="shot">
+            <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>mohamedsamirgallo.github.io/phys-x7k2m</span></div>
+            <img src="assets/works/phys.webp" width="1200" height="750" loading="lazy" decoding="async" alt="شاشة معمل الفيزياء التفاعلي وتجربة البندول">
+          </div>
+          <div class="work-body">
+            <h3>معمل الفيزياء</h3>
+            <p>تجارب فيزياء تفاعلية بالعربي: البندول، قانون أوم، أرخميدس — تغيّر القيم وتشوف النتيجة.</p>
+          </div>
+        </article>
+        <article class="work reveal">
+          <div class="shot">
+            <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>mohamedsamirgallo.github.io/mzakra/frog-preview</span></div>
+            <img src="assets/works/frog.webp" width="1200" height="750" loading="lazy" decoding="async" alt="شاشة درس تشريح الضفدع التفاعلي">
+          </div>
+          <div class="work-body">
+            <h3>تشريح الضفدع</h3>
+            <p>دليل تشريح خطوة بخطوة بالعربي والإنجليزي: الأدوات، الشق، والأجهزة الداخلية.</p>
+          </div>
+        </article>
+        </div>
+      </div>
       </div>
     </div>
   </section>
